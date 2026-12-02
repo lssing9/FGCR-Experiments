@@ -1,0 +1,4 @@
+﻿n,d,c_ratio,instances,fgcr_ros_equal,fgcr_numba_equal,all_pass,failed
+100,2,0.1,60,60,60,60,0
+100,2,0.3,60,60,60,60,0
+100,2,0.5,60,60,60,60,0

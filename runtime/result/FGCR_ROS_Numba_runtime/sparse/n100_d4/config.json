@@ -1,0 +1,18 @@
+{
+  "seed": 20261030,
+  "graphs_per_cell": 10,
+  "c_ratios": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "c_sets_per_ratio": 3,
+  "random_orders": 4,
+  "standard_orders": 4,
+  "standard_conditions": 10,
+  "warmups": 1,
+  "repetitions": 10,
+  "verify": true,
+  "algorithm_version": "FGCR_original_ROS_original_FGCR_Numba_optimized_v1",
+  "signature": "b35491ab1d47"
+}

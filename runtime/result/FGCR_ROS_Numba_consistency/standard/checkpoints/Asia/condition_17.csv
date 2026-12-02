@@ -1,0 +1,5 @@
+﻿source,network,d,c_ratio,graph_id,graph_seed,c_id,c_seed,order_id,order_seed,c_size,n,m,C,beta,fgcr_edges,ros_edges,numba_edges,fgcr_ros_equal,fgcr_numba_equal,fgcr_valid,ros_valid,numba_valid,all_pass
+standard,Asia,1.0,0.375,1,402261877,17,1000402261877,1,2040226187700,3,8,8,"[""asia"", ""bronc"", ""smoke""]","[""asia"", ""smoke"", ""tub"", ""bronc"", ""lung"", ""either"", ""xray"", ""dysp""]",4,4,4,1,1,1,1,1,1
+standard,Asia,1.0,0.375,1,402261877,17,1000402261877,2,2040226187701,3,8,8,"[""asia"", ""bronc"", ""smoke""]","[""asia"", ""smoke"", ""tub"", ""lung"", ""either"", ""bronc"", ""xray"", ""dysp""]",4,4,4,1,1,1,1,1,1
+standard,Asia,1.0,0.375,1,402261877,17,1000402261877,3,2040226187702,3,8,8,"[""asia"", ""bronc"", ""smoke""]","[""smoke"", ""asia"", ""lung"", ""tub"", ""bronc"", ""either"", ""dysp"", ""xray""]",4,4,4,1,1,1,1,1,1
+standard,Asia,1.0,0.375,1,402261877,17,1000402261877,4,2040226187703,3,8,8,"[""asia"", ""bronc"", ""smoke""]","[""asia"", ""smoke"", ""tub"", ""lung"", ""either"", ""xray"", ""bronc"", ""dysp""]",4,4,4,1,1,1,1,1,1
